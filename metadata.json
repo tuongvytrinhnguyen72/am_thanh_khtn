@@ -1,0 +1,6 @@
+{
+  "name": "Thí Nghiệm 3D: Âm Thanh Trong Chân Không",
+  "description": "Mô phỏng phòng thí nghiệm Vật lí 3D tương tác (Hình 12.8 SGK) chứng minh âm thanh cần môi trường vật chất để truyền và không truyền được trong chân không.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
